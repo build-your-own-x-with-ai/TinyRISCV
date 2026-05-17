@@ -1,0 +1,37 @@
+[*]
+[*] GTKWave Analyzer v3.3.104 (w)1999-2020 BSI
+[*]
+[dumpfile] "riscv_core.vcd"
+[savefile] "wave.gtkw"
+[timestart] 0
+[size] 1920 1080
+[pos] -1 -1
+*-18.0 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] riscv_core_tb.
+[treeopen] riscv_core_tb.uut.
+[sst_width] 250
+[signals_width] 250
+[sst_expanded] 1
+[sst_vpaned_height] 300
+@28
+riscv_core_tb.clk
+riscv_core_tb.rst_n
+riscv_core_tb.halt
+@22
+riscv_core_tb.pc_out[31:0]
+riscv_core_tb.uut.instr[31:0]
+riscv_core_tb.uut.opcode[6:0]
+@28
+riscv_core_tb.uut.reg_write
+@22
+riscv_core_tb.uut.rs1_data[31:0]
+riscv_core_tb.uut.rs2_data[31:0]
+riscv_core_tb.uut.alu_result[31:0]
+riscv_core_tb.uut.write_back_data[31:0]
+@28
+riscv_core_tb.uut.mem_read
+riscv_core_tb.uut.mem_write
+@22
+riscv_core_tb.uut.pc_next[31:0]
+[pattern_trace] 1
+[pattern_trace] 0

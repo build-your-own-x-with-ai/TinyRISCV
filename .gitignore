@@ -1,0 +1,8 @@
+*.vcd
+*.vvp
+*.o
+*.elf
+*.hex
+*.out
+*.log
+.DS_Store

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(chmod +x *)",
+      "Bash(./compile.sh)",
+      "Bash(make compile *)",
+      "Bash(make simulate *)",
+      "Bash(cpan Switch)",
+      "Bash(brew list *)",
+      "Bash(grep -E \"\\(gtkwave$|\\\\.app\\)\")",
+      "Bash(open *)",
+      "Bash(python3 tools/vcd_viewer.py sim/riscv_core.vcd)",
+      "Bash(python3 *)"
+    ]
+  }
+}
